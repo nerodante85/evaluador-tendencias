@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T14:10",
+  "generated_at": "2026-12-02T14:10",
   "source": "TRM oficial · datos.gov.co (Banco de la República / Superfinanciera)",
   "usdcop": {
-    "actual": 3495.8,
-    "cambio_30d_pct": 9.32,
+    "actual": 3490.6,
+    "cambio_30d_pct": 10.1,
     "direccion": "subiendo",
     "trayectoria": [
-      3632,
-      3441,
-      3132,
-      3214,
-      3341,
-      3496
+      3647,
+      3403,
+      3144,
+      3184,
+      3313,
+      3491
     ],
-    "fecha_dato": "2026-12-01",
+    "fecha_dato": "2026-12-02",
     "fuente": "TRM oficial · datos.gov.co (Banco de la República / Superfinanciera)"
   }
 }
